@@ -1,0 +1,11 @@
+{
+  "id": "access.accesspsa",
+  "name": "AccessPSA",
+  "description": "",
+  "applicationId": "",
+  "maxInstances": 5,
+  "layoutMode": "viewport",
+  "settings": {
+    "defaultUrl": "http://localhost:5001"
+  }
+}

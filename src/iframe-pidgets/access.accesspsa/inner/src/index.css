@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900");
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: Roboto;
+    font-size: 12px;
+}
+
+#root {
+    height: 100vh;
+}
+
+a {
+    color: #099;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+a, a:hover {
+    text-decoration: none;
+}

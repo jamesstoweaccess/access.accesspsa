@@ -6,7 +6,8 @@
     "start": "workspace-build-tool serve",
     "build": "workspace-build-tool build",
     "test": "workspace-build-tool test",
-    "lint": "workspace-build-tool lint"
+    "lint": "workspace-build-tool lint",
+    "start:AccessPSA": "workspace-build-tool serve --external-app access.AccessPSA --port 5001"
   },
   "browserslist": [
     ">0.2%",
